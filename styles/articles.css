@@ -1,4 +1,4 @@
-/* Enhanced Article Content Styling */
+
 .prose {
   color: #374151;
   line-height: 1.75;
@@ -195,7 +195,7 @@
   margin: 3rem 0;
 }
 
-/* RTL Support for Arabic */
+
 [dir="rtl"] .prose {
   text-align: right;
 }
@@ -229,7 +229,7 @@
   text-align: right;
 }
 
-/* Mobile Responsiveness */
+
 @media (max-width: 768px) {
   .prose {
     font-size: 1rem;
@@ -264,7 +264,7 @@
   }
 }
 
-/* Animation for article cards */
+
 @keyframes slideInUp {
   from {
     opacity: 0;
@@ -280,7 +280,7 @@
   animation: slideInUp 0.6s ease-out forwards;
 }
 
-/* Enhanced hover animations for article cards */
+
 .article-card-hover {
   position: relative;
   overflow: hidden;

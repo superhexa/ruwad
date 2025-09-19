@@ -1,5 +1,5 @@
 {
-  "name": "hurass-al-thughur",
+  "name": "ruwwad",
   "version": "0.1.0",
   "private": true,
   "prettier": {
@@ -63,5 +63,7 @@
     "postcss": "^8.4.35",
     "tailwindcss": "^3.4.1",
     "typescript": "^5"
-  }
+  },
+  "author": "اوس التميمي",
+  "description": "منصة أردنية للتعلّم والثقافة والمعرفة"
 }

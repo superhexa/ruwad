@@ -125,7 +125,7 @@ The word "Islam" is derived from the Arabic root "S-L-M" which indicates safety,
 
 Islam aligns with the pure nature that Allah has created in people. It is a simple and clear religion, with no complexity or ambiguity.`,
       image: "/images/what-is-islam.jpg",
-      author: isArabic ? "فريق حراس الثغور" : "Hurass Team",
+      author: isArabic ? "فريق رُوَّاد" : "Hurass Team",
       date: isArabic ? "١٥ ربيع الأول ١٤٤٥" : "October 15, 2023",
       readTime: 8,
       tags: isArabic
@@ -212,7 +212,7 @@ He is Muhammad son of Abdullah, son of Abdul Muttalib, son of Hashim, son of Abd
 
 The Prophet (peace be upon him) died in Madinah in the eleventh year of Hijra, having conveyed the message, fulfilled the trust, and advised the nation.`,
       image: "/images/prophet-muhammad.jpg",
-      author: isArabic ? "فريق حراس الثغور" : "Hurass Team",
+      author: isArabic ? "فريق رُوَّاد" : "Hurass Team",
       date: isArabic ? "٢٢ ربيع الأول ١٤٤٥" : "October 22, 2023",
       readTime: 10,
       tags: isArabic
@@ -325,7 +325,7 @@ Covers all aspects of life: faith, worship, transactions, ethics
 - Meccan and Medinan chapters
 - Authentic recitations`,
       image: "/images/quran.jpg",
-      author: isArabic ? "فريق حراس الثغور" : "Hurass Team",
+      author: isArabic ? "فريق رُوَّاد" : "Hurass Team",
       date: isArabic ? "٥ ربيع الآخر ١٤٤٥" : "November 5, 2023",
       readTime: 12,
       tags: isArabic
