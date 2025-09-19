@@ -1,0 +1,452 @@
+{
+  "common": {
+    "language": "English",
+    "switchLanguage": "العربية",
+    "home": "Home",
+    "magazine": "Magazine",
+    "dawah": "Dawah",
+    "library": "Library",
+    "articles": "Articles",
+    "contact": "Contact",
+    "readMore": "Read More",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "delete",
+    "viewAll": "View All",
+    "preview": "Preview",
+    "download": "Download",
+    "share": "Share",
+    "items": "items",
+    "loading": "Loading...",
+    "sending": "Sending...",
+    "madeWith": "Made with",
+    "by": "by",
+    "goToLibrary": "Go to Library",
+    "siteName": "Hurass Al-Thughur",
+    "send": "Send",
+    "goBack": "Go Back",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "notSignedIn": "You are not signed in. Please sign in or create an account to access this page."
+  },
+  "auth": {
+    "signin": "Sign In",
+    "signout": "Sign Out",
+    "signup": "Sign Up",
+    "name": "Name",
+    "password": "Password",
+    "email": "Email",
+    "signinSuccess": "Login successful!",
+    "signoutSuccess": "Logout successful!",
+    "signupSuccess": "Registration successful! Please check your email to verify your account.",
+    "signinError": "Invalid username or password.",
+    "signupError": "Registration failed. Please try again.",
+    "dontHaveAccount": "Don't have an account?",
+    "alreadyHaveAccount": "Already have an account?",
+    "adminPasswordRequired": "Admin Password Required",
+    "enterAdminPassword": "Please enter the admin password to proceed with this action.",
+    "incorrectPassword": "Incorrect password. Please try again."
+  },
+  "home": {
+    "title": "Hurass Home",
+    "description": "Hurass Al-Thughur Platform for Islamic Outreach",
+    "welcome": "Welcome to Hurass Al-Thughur Platform",
+    "about": "About the Team",
+    "aboutText": "Hurass Al-Thughur team is a group of Islamic preachers and specialists in the field of Islamic dawah, seeking to spread accurate knowledge about Islam and provide useful dawah materials.",
+    "sections": "Website Sections",
+    "exploreMore": "Explore More",
+    "magazineDescription": "Browse magazine issues and PDF files with high quality",
+    "dawahDescription": "Introductory materials about Islam for non-Muslims",
+    "articlesDescription": "Various articles on important topics.",
+    "libraryDescription": "Comprehensive library of images and brochures"
+  },
+  "magazine": {
+    "title": "Hurass Magazine",
+    "page": "Page",
+    "description": "Browse magazine issues and PDF files with high quality",
+    "latestIssues": "Latest Issues",
+    "allIssues": "All Issues",
+    "categories": "Categories",
+    "pdfViewer": "Browse PDF Files",
+    "readNow": "Read Now",
+    "download": "Download",
+    "previousPage": "Previous",
+    "nextPage": "Next",
+    "zoomIn": "Zoom In",
+    "zoomOut": "Zoom Out",
+    "loading": "Loading...",
+    "error": "Error loading PDF",
+    "search": "Search in document",
+    "thumbnails": "Thumbnails",
+    "fullscreen": "Fullscreen",
+    "fitWidth": "Fit Width",
+    "fitPage": "Fit Page",
+    "print": "Print",
+    "single": "Single Issue",
+    "continuous": "Continuous",
+    "facing": "Facing Pages",
+    "issues": {
+      "issue1": {
+        "title": "The First Issue",
+        "description": "Not Quranists: Instinct and Covenant",
+        "date": "2025"
+      },
+      "issue2": {
+        "title": "The Second Issue",
+        "description": "Tawhid Al-Uluhiyyah and Linguistic Weakness",
+        "date": "2025"
+      },
+      "issue3": {
+        "title": "The Third Issue",
+        "description": "Proofs of Prophethood and Orientalist Narratives",
+        "date": "2025"
+      },
+      "issue4": {
+        "title": "The Fourth Issue",
+        "description": "Spiritual Atheism. Proofs of Prophethood. The Twenty Revolution",
+        "date": "2025"
+      },
+      "issue5": {
+        "title": "The Fifth Issue",
+        "description": "The Map to the Path. What is Fitrah",
+        "date": "2025"
+      },
+      "issue6": {
+        "title": "The Sixth Issue",
+        "description": "South America Culture Religion on How to Call",
+        "date": "2025",
+        "author": "Ibn Abd al-Sabour"
+      },
+      "issue7": {
+        "title": "Proof of the Prophethood of Muhammad",
+        "description": "Research on the Prophethood of Muhammad (PBUH)",
+        "date": "2025",
+        "author": "Muhammad Diab"
+      },
+      "issue8": {
+        "title": "Secularization of Nations",
+        "description": "A Study on the Secularization of Nations and Its Impact on the Islamic World",
+        "date": "2025",
+        "author": "Abdel Nour Al-Jazairi"
+      }
+    },
+    "categoryNames": {
+      "aqeedah": "Aqeedah",
+      "fiqh": "Fiqh",
+      "prophetBiography": "Prophetic Biography",
+      "islamicHistory": "Islamic History"
+    }
+  },
+  "dawah": {
+    "title": "Dawah Outreach",
+    "description": "Introductory materials about Islam for non-Muslims",
+    "introToIslam": "Introduction to Islam",
+    "newMuslims": "New Muslims",
+    "materials": "Dawah Materials",
+    "download": "Download",
+    "share": "Share",
+    "articles": {
+      "whatIsIslam": {
+        "title": "What is Islam?",
+        "excerpt": "Learn about the basics of Islam and its five pillars..."
+      },
+      "whoIsMuhammad": {
+        "title": "Who is Muhammad?",
+        "excerpt": "Learn about the life of Prophet Muhammad (PBUH)..."
+      },
+      "holyQuran": {
+        "title": "The Holy Quran",
+        "excerpt": "Information about the Holy Quran, the sacred book of Muslims..."
+      }
+    },
+    "newMuslimMaterials": {
+      "firstSteps": {
+        "title": "Your First Steps in Islam",
+        "type": "PDF Guide"
+      },
+      "learnPrayer": {
+        "title": "Learn How to Pray",
+        "type": "Tutorial Video"
+      },
+      "dailyRemembrances": {
+        "title": "Daily Remembrances",
+        "type": "PDF Booklet"
+      }
+    },
+    "downloadableImages": {
+      "pillarsOfIslam": "Pillars of Islam",
+      "pillarsOfFaith": "Pillars of Faith",
+      "mosqueMap": "Mosque Map"
+    }
+  },
+  "library": {
+    "title": "Dawah Library",
+    "description": "Comprehensive library of images, brochures and PDF files",
+    "categories": "Categories",
+    "images": "Images",
+    "brochures": "Brochures",
+    "pdfs": "PDF Files",
+    "browsePDFs": "Browse PDF Files",
+    "viewPDF": "View PDF",
+    "noPDFsFound": "No PDF files found",
+    "search": "Search",
+    "searchPlaceholder": "Search PDF files...",
+    "download": "Download",
+    "preview": "Preview",
+    "viewAll": "View All",
+    "previousPage": "Previous",
+    "nextPage": "Next",
+    "zoomIn": "Zoom In",
+    "zoomOut": "Zoom Out",
+    "loading": "Loading...",
+    "error": "Error loading PDF",
+    "searchInDocument": "Search in document",
+    "thumbnails": "Thumbnails",
+    "fullscreen": "Fullscreen",
+    "fitWidth": "Fit Width",
+    "fitPage": "Fit Page",
+    "print": "Print",
+    "categoryNames": {
+      "tawheed": "Tawheed",
+      "worship": "Worship",
+      "ethics": "Ethics",
+      "prophetBiography": "Prophet's Biography",
+      "family": "Family",
+      "society": "Society"
+    },
+    "imageTopics": {
+      "pillarsOfIslam": "Pillars of Islam",
+      "namesOfAllah": "Names of Allah",
+      "prayer": "Prayer",
+      "fasting": "Fasting",
+      "hajj": "Hajj",
+      "zakah": "Zakah"
+    },
+    "brochureTopics": {
+      "newMuslimGuide": "New Muslim Guide",
+      "howToPray": "How to Pray",
+      "supplications": "Supplications from Quran and Sunnah"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "We'd love to hear from you. Send us a message or contact us directly.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!",
+    "error": "Failed to send message. Please try again.",
+    "directContact": "Direct Contact",
+    "emailAddress": "Email Address",
+    "phoneNumber": "Phone Number",
+    "telegram": "Telegram",
+    "visitUs": "Visit Us",
+    "emailUs": "Email Us",
+    "callUs": "Call Us",
+    "address": "123 Example Street, Cairo, Egypt",
+    "email_contact": "contact@hurass-al-thughur.org",
+    "phone": "+20 1010352387",
+    "formTitle": "Contact Form",
+    "thankYou": "Thank you for your message! We will get back to you soon.",
+    "sendAnother": "Send another message"
+  },
+  "articles": {
+    "articles": "Articles",
+    "articlesSectionDescription": "Various articles on important topics.",
+    "articleLang": "Article Language",
+    "viewArticle": "View Article",
+    "addArticle": "Add an Article",
+    "addNewArticle": "Add New Article",
+    "editArticle": "Edit an Article",
+    "noArticlesYet": "No articles have been added yet.",
+    "author": "Author",
+    "title": "Title",
+    "excerpt": "Excerpt",
+    "content": "Content",
+    "searchByTitle": "Search by Title",
+    "searchTitlePlaceholder": "Search article titles...",
+    "filterByTitle": "Filter by Title",
+    "allTitles": "All Titles",
+    "filterByAuthor": "Filter by Author",
+    "allAuthors": "All Authors",
+    "clearFilters": "Clear Filters",
+    "showingResults": "Showing {count} of {total} articles",
+    "noMatchingArticles": "No matching articles found",
+    "noMatchingArticlesDescription": "Try adjusting your search criteria or clearing the filters."
+  },
+  "footer": {
+    "rightsReserved": "© 2025 Hurass Al-Thughur. All rights reserved.",
+    "terms": "Terms and Conditions",
+    "privacy": "Privacy Policy",
+    "quickLinks": "Quick Links",
+    "contactUs": "Contact Us",
+    "followUs": "Follow Us",
+    "aboutFooter": "Islamic outreach platform seeking to spread accurate knowledge about Islam",
+    "location": "Saudi Arabia",
+    "authorName": "Mahmoud Mansy",
+    "logoText": "Hurass Al-Thughur",
+    "logoDescription": "Islamic outreach platform seeking to spread accurate knowledge about Islam",
+    "madeWith": "Made with",
+    "by": "by"
+  },
+  "notFound": {
+    "title": "PDF Not Found",
+    "message": "The PDF file you're looking for doesn't exist or has been moved.",
+    "backToLibrary": "Back to Library",
+    "fileNotFound": "File Not Found",
+    "fileMessage": "Sorry, we couldn't find the requested PDF file.",
+    "returnToLibrary": "Return to Library",
+    "goToLibrary": "Go to Library",
+    "pageNotAvailable": "Page Not Available",
+    "selectPDF": "Please select a PDF file to view from the library page.",
+    "goToHome": "Go to Home Page"
+  },
+  "errors": {
+    "pdfNotFound": "PDF file not found",
+    "loadingError": "Error loading content",
+    "networkError": "Network connection error"
+  },
+  "pdfViewer": {
+    "loadingViewer": "Loading PDF Viewer",
+    "loadingDocument": "Please wait while we prepare your document...",
+    "errorLoadingPDFs": "Error Loading PDFs",
+    "noMagazinesAvailable": "No magazines available",
+    "checkBackLater": "Please check back later for new content.",
+    "materialNotFound": "Material Not Found",
+    "requestedMaterialNotFound": "The requested dawah material was not found.",
+    "introduction": "Introduction",
+    "conclusion": "Conclusion",
+    "relatedMaterials": "Related Materials",
+    "downloadMaterial": "Download This Material",
+    "downloadDescription": "Get a PDF copy for offline reading or printing and distribution",
+    "topics": "Topics:",
+    "readMore": "Read more →",
+    "difficulty": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "difficultyArabic": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "breadcrumb": "Breadcrumb",
+    "searchResults": "Search Results",
+    "noMatches": "No matches found",
+    "matches": "matches found",
+    "actualSize": "Actual Size",
+    "pageWidth": "Page Width",
+    "twoPages": "Two Pages",
+    "outline": "Outline",
+    "bookmark": "Bookmark",
+    "annotations": "Annotations",
+    "highlight": "Highlight",
+    "notes": "Notes"
+  },
+  "navigation": {
+    "breadcrumbHome": "Home",
+    "breadcrumbDawah": "Dawah",
+    "breadcrumbLibrary": "Library",
+    "breadcrumbMagazine": "Magazine"
+  },
+  "newsletter": {
+    "subscribeTitle": "Subscribe to Newsletter",
+    "subscribeDescription": "Get the latest issues and featured articles in your email",
+    "subscribe": "Subscribe",
+    "enterEmail": "Enter your email"
+  },
+  "seo": {
+    "keywords": "Hurass Al-Thughur, Islamic Outreach, Islamic Magazine, Dawah Library, Introduction to Islam"
+  },
+  "hardcoded": {
+    "editorialTeam": "Editorial Team",
+    "faith": "Faith",
+    "monotheism": "Monotheism",
+    "jurisprudence": "Jurisprudence",
+    "rulings": "Rulings",
+    "prophetsBiography": "Prophet's Biography",
+    "ethics": "Ethics",
+    "prophethood": "Prophethood",
+    "fitrah": "Fitrah",
+    "guidance": "Guidance",
+    "articlesAboutIslamic": "Articles about Islamic faith and monotheism",
+    "islamicJurisprudenceRulings": "Islamic jurisprudence and religious rulings",
+    "biographyOfProphet": "Biography of Prophet Muhammad (PBUH)",
+    "historyOfIslamic": "History of Islamic civilization",
+    "skipToMainContent": "Skip to main content",
+    "skipToSearch": "Skip to search",
+    "skipToFilters": "Skip to filters",
+    "skipToIssuesGrid": "Skip to issues grid",
+    "skipToLatestIssues": "Skip to latest issues",
+    "skipToPDFViewer": "Skip to PDF viewer",
+    "skipToCategories": "Skip to categories",
+    "breadcrumb": "Breadcrumb",
+    "searchIssues": "Search Issues",
+    "searchIssuesPlaceholder": "Search issues...",
+    "searchMagazinePlaceholder": "Search magazine issues...",
+    "loadingPDFViewer": "Loading PDF viewer...",
+    "allCategories": "All Categories",
+    "newestFirst": "Newest First",
+    "oldestFirst": "Oldest First",
+    "title": "Title",
+    "sortBy": "Sort by:",
+    "filterByCategory": "Filter by Category",
+    "browseCategoryText": "Browse category",
+    "exploreSections": "Explore different sections of the magazine and browse content by your interests",
+    "browse": "Browse",
+    "issuesInCategory": "issues in this category",
+    "issueWord": "Issues",
+    "pageWord": "Pages",
+    "issues": "Issues",
+    "pages": "Pages",
+    "issuesOf": "Issues of",
+    "issueInThisCategory": "issue in this category",
+    "issuesInThisCategory": "issues in this category",
+    "noIssuesYetDescription": "No issues have been published in this category yet. Check back later.",
+    "noIssuesYet": "No Issues Yet",
+    "noIssuesPublished": "No issues have been published in this category yet. Check back later.",
+    "browseAllIssues": "Browse All Issues",
+    "otherCategories": "Other Categories",
+    "issuesGrid": "Magazine issues grid",
+    "didntFindLooking": "Didn't find what you're looking for?",
+    "browseAdditionalMaterials": "Browse our additional materials library or contact us for special requests",
+    "browseLibrary": "Browse Library",
+    "contactUs": "Contact Us",
+    "ethicsInIslam": "Ethics in Islam",
+    "ethicsInIslamDesc": "A comprehensive guide to Islamic ethics and their application in daily life",
+    "zakatRulings": "Zakat and its Rulings",
+    "zakatRulingsDesc": "A detailed guide to Zakat rulings and amounts",
+    "prayerInIslam": "Prayer in Islam",
+    "prayerInIslamDesc": "Etiquette of prayer and blessed times for supplication",
+    "monthsEnglish": {
+      "october2023": "October 2023",
+      "september2023": "September 2023",
+      "august2023": "August 2023"
+    },
+    "islamicMonthsToGregorian": {
+      "rabiAlAwwal1445": "October 2023",
+      "safar1445": "September 2023",
+      "muharram1445": "August 2023"
+    },
+    "opensInNewPage": "Opens in new page",
+    "selectIssue": "Select Issue",
+    "noIssuesAvailable": "No issues available",
+    "monotheismPolytheism": "Monotheism and Polytheism",
+    "monotheismPolytheismDesc": "Understanding the concept of monotheism and types of polytheism",
+    "fastingRulings": "Fasting Rulings",
+    "fastingRulingsDesc": "Jurisprudential rulings related to fasting and seclusion",
+    "monthJuly2023": "July 2023",
+    "monthMarch2023": "March 2023",
+    "rightlyGuidedCaliphate": "The Rightly-Guided Caliphate",
+    "rightlyGuidedCaliphateDesc": "History of the Rightly-Guided Caliphs and their achievements",
+    "monthJanuary2023": "January 2023",
+    "hijriMonths": {
+      "dhuAlHijjah1444": "July 2023",
+      "shaban1444": "March 2023",
+      "jumadaAlAkhirah1444": "January 2023"
+    }
+  }
+}

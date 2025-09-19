@@ -1,0 +1,458 @@
+{
+  "common": {
+    "language": "العربية",
+    "switchLanguage": "English",
+    "home": "الرئيسية",
+    "magazine": "المجلة",
+    "dawah": "الدعوة",
+    "library": "المكتبة",
+    "articles": "المقالات",
+    "contact": "اتصل بنا",
+    "readMore": "اقرأ المزيد",
+    "send": "إرسال",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "viewAll": "عرض الكل",
+    "preview": "معاينة",
+    "download": "تحميل",
+    "share": "مشاركة",
+    "items": "عنصر",
+    "loading": "جاري التحميل...",
+    "sending": "جاري الإرسال...",
+    "madeWith": "صُنع بكل حب",
+    "by": "بواسطة",
+    "goToLibrary": "الذهاب إلى المكتبة",
+    "siteName": "حُراس الثغور",
+    "goBack": "العودة",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "notSignedIn": "لم تقم بتسجيل الدخول. يرجى تسجيل الدخول أو إنشاء حساب جديد للوصول إلى هذه الصفحة."
+  },
+  "auth": {
+    "signin": "تسجيل الدخول",
+    "signout": "تسجيل الخروج",
+    "signup": "إنشاء حساب",
+    "name": "الاسم",
+    "password": "كلمة المرور",
+    "email": "البريد الإلكتروني",
+    "signinSuccess": "تم تسجيل الدخول بنجاح!",
+    "signoutSuccess": "تم تسجيل الخروج بنجاح!",
+    "signupSuccess": "تم إنشاء الحساب بنجاح!",
+    "signinError": "خطأ في تسجيل الدخول. يرجى التحقق من البريد الإلكتروني وكلمة المرور.",
+    "signupError": "خطأ في إنشاء الحساب. يرجى التحقق من البيانات المدخلة.",
+    "dontHaveAccount": "ليس لديك حساب؟",
+    "alreadyHaveAccount": "لديك حساب بالفعل؟",
+    "adminPasswordRequired": "مطلوب كلمة مرور الإدارة",
+    "enterAdminPassword": "يرجى إدخال كلمة مرور الإدارة للمتابعة مع هذا الإجراء.",
+    "incorrectPassword": "كلمة مرور خاطئة. يرجى المحاولة مرة أخرى."
+  },
+  "home": {
+    "title": "حُراس الثغور - الرئيسية",
+    "description": "منصة حُراس الثغور لتعزيز الدعوة الإسلامية",
+    "welcome": "مرحباً بك في منصة حُراس الثغور",
+    "about": "نبذة عن الفريق",
+    "aboutText": "فريق حراس هو مجموعة من الدعاة والمتخصصين في مجال الدعوة الإسلامية، يسعون لنشر المعرفة الصحيحة عن الإسلام وتقديم المواد الدعوية المفيدة.",
+    "sections": "أقسام الموقع",
+    "exploreMore": "استكشف المزيد",
+    "magazineDescription": "تصفح أعداد المجلة وملفات PDF بأعلى جودة",
+    "dawahDescription": "مواد تعريفية بالإسلام ودعوة لغير المسلمين",
+    "articlesDescription": "مقالات متنوعة حول موضوعات هامة",
+    "libraryDescription": "مكتبة شاملة من الصور والمطويات"
+  },
+  "magazine": {
+    "title": "مجلة حُراس",
+    "description": "تصفح أعداد المجلة وملفات PDF بأعلى جودة",
+    "latestIssues": "آخر الإصدارات",
+    "allIssues": "جميع الإصدارات",
+    "categories": "التصنيفات",
+    "pdfViewer": "تصفح أعداد المجلة",
+    "readNow": "اقرأ الآن",
+    "download": "تحميل",
+    "previousPage": "السابق",
+    "nextPage": "التالي",
+    "zoomIn": "تكبير",
+    "zoomOut": "تصغير",
+    "loading": "جاري التحميل...",
+    "error": "خطأ في تحميل الملف",
+    "search": "البحث في المستند",
+    "thumbnails": "الصور المصغرة",
+    "fullscreen": "ملء الشاشة",
+    "fitWidth": "ملائمة العرض",
+    "fitPage": "ملائمة الصفحة",
+    "print": "طباعة",
+    "single": "عدد مفرد",
+    "continuous": "صفحات متصلة",
+    "facing": "صفحات متقابلة",
+    "page": "صفحة",
+    "issues": {
+      "issue1": {
+        "title": "العدد الأول",
+        "description": "ليسوا قرآنيين: الفطرة والميثاق",
+        "date": "2025",
+        "author": "قسم اللاهوت الإسلامي"
+      },
+      "issue2": {
+        "title": "العدد الثاني",
+        "description": "توحيد الألوهية وضعف الملكة اللغوية",
+        "date": "2025",
+        "author": "د. عبد الله اللغوي"
+      },
+      "issue3": {
+        "title": "العدد الثالث",
+        "description": "دلائل النبوة ومعركة الزلاقة",
+        "date": "2025",
+        "author": "مجلس الدراسات التاريخية"
+      },
+      "issue4": {
+        "title": "العدد الرابع",
+        "description": "الإلحاد الروحي. أدلة النبوة. ثورة العشرين",
+        "date": "2025",
+        "author": "مجلس البحوث الإسلامية"
+      },
+      "issue5": {
+        "title": "العدد الخامس",
+        "description": "الخريطة إلى الطريق. ما هي الفطرة",
+        "date": "2025",
+        "author": "قسم دراسات الفطرة"
+      },
+      "issue6": {
+        "title": "العدد السادس",
+        "description": "أمريكا الجنوبية ثقافة دينًا لكيفية الدعوة",
+        "date": "2025",
+        "author": "ابن عبدالصبور"
+      },
+      "issue7": {
+        "title": "إثبات نبوة محمد صلى الله عليه وسلم",
+        "description": "بحث في إثبات نبوة محمد صلى الله عليه وسلم",
+        "date": "2025",
+        "author": "محمد دياب"
+      },
+      "issue8": {
+        "title": "علمنة الشعوب",
+        "description": "دراسة في علمنة الشعوب وتأثيرها على الإسلام",
+        "date": "2025",
+        "author": "عبدالنور الجزائري"
+      }
+    },
+    "categoryNames": {
+      "aqeedah": "العقيدة",
+      "fiqh": "الفقه",
+      "prophetBiography": "السيرة النبوية",
+      "islamicHistory": "التاريخ الإسلامي"
+    }
+  },
+  "dawah": {
+    "title": "الدعوة لغير المسلمين",
+    "description": "مواد تعريفية بالإسلام ودعوة لغير المسلمين",
+    "introToIslam": "التعريف بالإسلام",
+    "newMuslims": "المسلم الجديد",
+    "materials": "المواد الدعوية",
+    "download": "تحميل",
+    "share": "مشاركة",
+    "articles": {
+      "whatIsIslam": {
+        "title": "ما هو الإسلام؟",
+        "excerpt": "تعرف على أساسيات الإسلام وأركانه الخمسة..."
+      },
+      "whoIsMuhammad": {
+        "title": "من هو محمد؟",
+        "excerpt": "تعرف على حياة النبي محمد صلى الله عليه وسلم..."
+      },
+      "holyQuran": {
+        "title": "القرآن الكريم",
+        "excerpt": "معلومات عن القرآن الكريم، كتاب المسلمين المقدس..."
+      }
+    },
+    "newMuslimMaterials": {
+      "firstSteps": {
+        "title": "خطواتك الأولى في الإسلام",
+        "type": "دليل PDF"
+      },
+      "learnPrayer": {
+        "title": "تعلم الصلاة",
+        "type": "فيديو تعليمي"
+      },
+      "dailyRemembrances": {
+        "title": "الأذكار اليومية",
+        "type": "كتيب PDF"
+      }
+    },
+    "downloadableImages": {
+      "pillarsOfIslam": "أركان الإسلام",
+      "pillarsOfFaith": "أركان الإيمان",
+      "mosqueMap": "خريطة المساجد"
+    }
+  },
+  "library": {
+    "title": "المكتبة الدعوية",
+    "description": "مكتبة شاملة من الصور والمطويات وملفات PDF",
+    "categories": "التصنيفات",
+    "images": "الصور",
+    "brochures": "المطويات",
+    "pdfs": "ملفات PDF",
+    "browsePDFs": "تصفح ملفات PDF",
+    "viewPDF": "عرض الملف",
+    "noPDFsFound": "لم يتم العثور على ملفات PDF",
+    "search": "بحث",
+    "searchPlaceholder": "ابحث عن ملفات PDF...",
+    "download": "تحميل",
+    "preview": "معاينة",
+    "viewAll": "عرض الكل",
+    "previousPage": "السابق",
+    "nextPage": "التالي",
+    "zoomIn": "تكبير",
+    "zoomOut": "تصغير",
+    "loading": "جاري التحميل...",
+    "error": "خطأ في تحميل الملف",
+    "searchInDocument": "البحث في المستند",
+    "thumbnails": "الصور المصغرة",
+    "fullscreen": "ملء الشاشة",
+    "fitWidth": "ملائمة العرض",
+    "fitPage": "ملائمة الصفحة",
+    "print": "طباعة",
+    "categoryNames": {
+      "tawheed": "التوحيد",
+      "worship": "العبادات",
+      "ethics": "الأخلاق",
+      "prophetBiography": "السيرة النبوية",
+      "family": "العائلة",
+      "society": "المجتمع"
+    },
+    "imageTopics": {
+      "pillarsOfIslam": "أركان الإسلام",
+      "namesOfAllah": "أسماء الله الحسنى",
+      "prayer": "الصلاة",
+      "fasting": "الصوم",
+      "hajj": "الحج",
+      "zakah": "الزكاة"
+    },
+    "brochureTopics": {
+      "newMuslimGuide": "دليل المسلم الجديد",
+      "howToPray": "كيف تصلي",
+      "supplications": "أدعية من القرآن والسنة"
+    }
+  },
+  "contact": {
+    "title": "اتصل بنا",
+    "description": "نحن نحب أن نسمع منك. أرسل لنا رسالة أو تواصل معنا مباشرة.",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "message": "الرسالة",
+    "send": "إرسال الرسالة",
+    "sending": "جاري الإرسال...",
+    "success": "تم إرسال الرسالة بنجاح!",
+    "error": "فشل في إرسال الرسالة. يرجى المحاولة مرة أخرى.",
+    "directContact": "تواصل مباشر",
+    "emailAddress": "البريد الإلكتروني",
+    "phoneNumber": "رقم الهاتف",
+    "telegram": "تليجرام",
+    "visitUs": "زورونا",
+    "emailUs": "راسلونا",
+    "callUs": "اتصلوا بنا",
+    "address": "123 شارع المثال، القاهرة، مصر",
+    "email_contact": "contact@hurass-al-thughur.org",
+    "phone": "+20 1010352387",
+    "formTitle": "نموذج الاتصال",
+    "thankYou": "شكراً لك على رسالتك! سنعود إليك قريباً.",
+    "sendAnother": "إرسال رسالة أخرى"
+  },
+  "articles": {
+    "articles": "المقالات",
+    "articlesSectionDescription": "مقالات متنوعة حول موضوعات هامة.",
+    "articleLang": "لغة المقال",
+    "viewArticle": "عرض المقال",
+    "addArticle": "إضافة مقال",
+    "addNewArticle": "إضافة مقال جديد",
+    "editArticle": "تعديل المقال",
+    "noArticlesYet": "لا توجد مقالات حتى الآن.",
+    "author": "المؤلف",
+    "title": "العنوان",
+    "excerpt": "نبذة",
+    "content": "المحتوى",
+    "searchByTitle": "البحث بالعنوان",
+    "searchTitlePlaceholder": "ابحث في عناوين المقالات...",
+    "filterByTitle": "تصفية بالعنوان",
+    "allTitles": "جميع العناوين",
+    "filterByAuthor": "تصفية بالمؤلف",
+    "allAuthors": "جميع المؤلفين",
+    "clearFilters": "مسح الفلتر",
+    "showingResults": "عرض {count} من {total} مقال",
+    "noMatchingArticles": "لا توجد مقالات مطابقة",
+    "noMatchingArticlesDescription": "جرب تعديل معايير البحث أو مسح الفلتر."
+  },
+  "footer": {
+    "rightsReserved": "© 2025 حُراس الثغور. جميع الحقوق محفوظة.",
+    "terms": "الشروط والأحكام",
+    "privacy": "سياسة الخصوصية",
+    "quickLinks": "روابط سريعة",
+
+    "contactUs": "تواصل معنا",
+    "followUs": "تابعنا",
+    "aboutFooter": "منصة دعوية تسعى لنشر المعرفة الصحيحة عن الإسلام",
+    "location": "المملكة العربية السعودية",
+    "authorName": "محمود المنسي",
+    "logoText": "حُراس الثغور",
+    "logoDescription": "منصة دعوية تسعى لنشر المعرفة الصحيحة عن الإسلام",
+    "madeWith": "صُنع بكل حب",
+    "by": "بواسطة"
+  },
+  "notFound": {
+    "title": "لم يتم العثور على الملف",
+    "message": "ملف PDF الذي تبحث عنه غير موجود أو تم نقله.",
+    "backToLibrary": "العودة إلى المكتبة",
+    "fileNotFound": "الملف غير موجود",
+    "fileMessage": "عذرًا، لم نتمكن من العثور على ملف PDF المطلوب.",
+    "returnToLibrary": "العودة إلى المكتبة",
+    "goToLibrary": "الذهاب إلى المكتبة",
+    "pageNotAvailable": "الصفحة غير متاحة",
+    "selectPDF": "يرجى تحديد ملف PDF لعرضه من صفحة المكتبة.",
+    "goToHome": "الذهاب إلى الصفحة الرئيسية"
+  },
+  "errors": {
+    "pdfNotFound": "لم يتم العثور على ملف PDF",
+    "loadingError": "خطأ في تحميل المحتوى",
+    "networkError": "خطأ في الاتصال بالشبكة"
+  },
+  "pdfViewer": {
+    "loadingViewer": "تحميل عارض PDF",
+    "loadingDocument": "يُرجى الانتظار بينما نحضر المستند...",
+    "errorLoadingPDFs": "خطأ في تحميل ملفات PDF",
+    "noMagazinesAvailable": "لا توجد مجلات متاحة",
+    "checkBackLater": "يُرجى المراجعة لاحقاً للمحتوى الجديد.",
+    "materialNotFound": "المادة غير موجودة",
+    "requestedMaterialNotFound": "المادة الدعوية المطلوبة غير موجودة.",
+    "introduction": "مقدمة",
+    "conclusion": "خاتمة",
+    "relatedMaterials": "مواد ذات صلة",
+    "downloadMaterial": "حمل هذه المادة",
+    "downloadDescription": "احصل على نسخة PDF للقراءة دون اتصال أو للطباعة والتوزيع",
+    "topics": "المواضيع:",
+    "readMore": "اقرأ المزيد →",
+    "difficulty": {
+      "beginner": "مبتدئ",
+      "intermediate": "متوسط",
+      "advanced": "متقدم"
+    },
+    "difficultyArabic": {
+      "beginner": "مبتدئ",
+      "intermediate": "متوسط",
+      "advanced": "متقدم"
+    },
+    "breadcrumb": "مسار التنقل",
+    "searchResults": "نتائج البحث",
+    "noMatches": "لا توجد نتائج",
+    "matches": "نتيجة موجودة",
+    "actualSize": "الحجم الفعلي",
+    "pageWidth": "عرض الصفحة",
+    "twoPages": "صفحتان",
+    "outline": "المخطط",
+    "bookmark": "علامة مرجعية",
+    "annotations": "التعليقات التوضيحية",
+    "highlight": "تمييز",
+    "notes": "ملاحظات"
+  },
+  "navigation": {
+    "breadcrumbHome": "الرئيسية",
+    "breadcrumbDawah": "الدعوة",
+    "breadcrumbLibrary": "المكتبة",
+    "breadcrumbMagazine": "المجلة"
+  },
+  "newsletter": {
+    "subscribeTitle": "اشترك في النشرة الإخبارية",
+    "subscribeDescription": "احصل على آخر الإصدارات والمقالات المميزة في بريدك الإلكتروني",
+    "subscribe": "اشترك",
+    "enterEmail": "أدخل بريدك الإلكتروني"
+  },
+  "seo": {
+    "keywords": "حراس الثغور، دعوة إسلامية، مجلة إسلامية، المكتبة الدعوية، تعريف الإسلام"
+  },
+  "hardcoded": {
+    "editorialTeam": "فريق التحرير",
+    "faith": "الإيمان",
+    "monotheism": "التوحيد",
+    "jurisprudence": "الفقه",
+    "rulings": "الأحكام",
+    "prophetsBiography": "السيرة النبوية",
+    "ethics": "الأخلاق",
+    "prophethood": "النبوة",
+    "fitrah": "الفطرة",
+    "guidance": "الهداية",
+    "articlesAboutIslamic": "مقالات حول العقيدة والتوحيد الإسلامي",
+    "islamicJurisprudenceRulings": "الفقه الإسلامي والأحكام الشرعية",
+    "biographyOfProphet": "سيرة النبي محمد صلى الله عليه وسلم",
+    "historyOfIslamic": "تاريخ الحضارة الإسلامية",
+    "skipToMainContent": "انتقل إلى المحتوى الرئيسي",
+    "skipToSearch": "انتقل إلى البحث",
+    "skipToFilters": "انتقل إلى الفلتر",
+    "skipToIssuesGrid": "انتقل إلى شبكة الإصدارات",
+    "skipToLatestIssues": "انتقل إلى آخر الإصدارات",
+    "skipToPDFViewer": "انتقل إلى عارض PDF",
+    "skipToCategories": "انتقل إلى التصنيفات",
+    "breadcrumb": "مسار التنقل",
+    "searchIssues": "البحث في الإصدارات",
+    "searchIssuesPlaceholder": "البحث في الإصدارات...",
+    "searchMagazinePlaceholder": "البحث في إصدارات المجلة...",
+    "loadingPDFViewer": "جاري تحميل عارض PDF...",
+    "allCategories": "جميع التصنيفات",
+    "newestFirst": "الأحدث أولاً",
+    "oldestFirst": "الأقدم أولاً",
+    "title": "العنوان",
+    "sortBy": "ترتيب حسب:",
+    "filterByCategory": "تصفية حسب التصنيف",
+    "browseCategoryText": "تصفح التصنيف",
+    "exploreSections": "استكشف أقسام مختلفة من المجلة وتصفح المحتوى حسب اهتماماتك",
+    "browse": "تصفح",
+    "issuesInCategory": "إصدارات في هذا التصنيف",
+    "issueWord": "الإصدارات",
+    "pageWord": "الصفحات",
+    "issues": "إصدارات",
+    "pages": "صفحات",
+    "issuesOf": "إصدارات",
+    "issueInThisCategory": "إصدار في هذا التصنيف",
+    "issuesInThisCategory": "إصدارات في هذا التصنيف",
+    "noIssuesYetDescription": "لم يتم نشر أي إصدارات في هذا التصنيف حتى الآن. تحقق مرة أخرى لاحقاً.",
+    "noIssuesYet": "لا توجد إصدارات بعد",
+    "noIssuesPublished": "لم يتم نشر أي إصدارات في هذا التصنيف بعد. تحقق مرة أخرى لاحقاً.",
+    "browseAllIssues": "تصفح جميع الإصدارات",
+    "otherCategories": "تصنيفات أخرى",
+    "issuesGrid": "شبكة إصدارات المجلة",
+    "didntFindLooking": "لم تجد ما تبحث عنه؟",
+    "browseAdditionalMaterials": "تصفح مكتبة المواد الإضافية الخاصة بنا أو اتصل بنا للطلبات الخاصة",
+    "browseLibrary": "تصفح المكتبة",
+    "contactUs": "اتصل بنا",
+    "ethicsInIslam": "الأخلاق في الإسلام",
+    "ethicsInIslamDesc": "دليل شامل للأخلاق الإسلامية وتطبيقها في الحياة اليومية",
+    "zakatRulings": "الزكاة وأحكامها",
+    "zakatRulingsDesc": "دليل مفصل لأحكام الزكاة ومقاديرها",
+    "prayerInIslam": "الدعاء في الإسلام",
+    "prayerInIslamDesc": "آداب الدعاء والأوقات المباركة للدعاء",
+    "monthsEnglish": {
+      "october2023": "أكتوبر 2023",
+      "september2023": "سبتمبر 2023",
+      "august2023": "أغسطس 2023"
+    },
+    "islamicMonthsToGregorian": {
+      "rabiAlAwwal1445": "أكتوبر 2023",
+      "safar1445": "سبتمبر 2023",
+      "muharram1445": "أغسطس 2023"
+    },
+    "opensInNewPage": "يفتح في صفحة جديدة",
+    "selectIssue": "اختر العدد",
+    "noIssuesAvailable": "لا توجد أعداد متاحة",
+    "monotheismPolytheism": "التوحيد والشرك",
+    "monotheismPolytheismDesc": "فهم مفهوم التوحيد وأنواع الشرك",
+    "fastingRulings": "أحكام الصيام",
+    "fastingRulingsDesc": "الأحكام الفقهية المتعلقة بالصيام والاعتكاف",
+    "monthJuly2023": "يوليو 2023",
+    "monthMarch2023": "مارس 2023",
+    "rightlyGuidedCaliphate": "الخلافة الراشدة",
+    "rightlyGuidedCaliphateDesc": "تاريخ الخلفاء الراشدين وإنجازاتهم",
+    "monthJanuary2023": "يناير 2023",
+    "hijriMonths": {
+      "dhuAlHijjah1444": "يوليو 2023",
+      "shaban1444": "مارس 2023",
+      "jumadaAlAkhirah1444": "يناير 2023"
+    }
+  }
+}
