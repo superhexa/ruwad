@@ -5,23 +5,23 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
-  --color-primary: #059669; /* emerald-600 */
-  --color-accent: #0369a1; /* blue-600 */
+  --color-primary: #059669; 
+  --color-accent: #0369a1; 
 }
 
-/* Default font settings */
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-roboto, Arial, Helvetica, sans-serif);
 }
 
-/* RTL specific adjustments */
+
 html[dir="rtl"] body {
   font-family: var(--font-cairo, Arial, Helvetica, sans-serif);
 }
 
-/* Custom animations */
+
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -37,7 +37,7 @@ html[dir="rtl"] body {
   animation: fadeIn 0.5s ease-out forwards;
 }
 
-/* Enhanced animations for articles */
+
 @keyframes slideInUp {
   from {
     opacity: 0;
@@ -98,7 +98,7 @@ html[dir="rtl"] body {
   animation: scaleIn 0.5s ease-out forwards;
 }
 
-/* Enhanced PDF viewer styles */
+
 .pdf-container {
   min-height: 600px;
   max-height: 800px;
@@ -153,7 +153,7 @@ html[dir="rtl"] body {
   margin-left: 0;
 }
 
-/* Thumbnail styles */
+
 .thumbnail-page {
   transition: all 0.2s ease;
   border-radius: 4px;
@@ -164,7 +164,7 @@ html[dir="rtl"] body {
   transform: scale(1.05);
 }
 
-/* Custom scrollbar for sidebar */
+
 .pdf-sidebar::-webkit-scrollbar {
   width: 6px;
 }
@@ -182,7 +182,7 @@ html[dir="rtl"] body {
   background: #94a3b8;
 }
 
-/* React-PDF specific overrides */
+
 .react-pdf__Page {
   display: flex !important;
   justify-content: center;
@@ -202,7 +202,7 @@ html[dir="rtl"] body {
   border-radius: 8px;
 }
 
-/* Mobile responsive adjustments */
+
 @media (max-width: 768px) {
   .pdf-facing {
     flex-direction: column;
@@ -219,7 +219,7 @@ html[dir="rtl"] body {
   }
 }
 
-/* Print styles */
+
 @media print {
   .pdf-controls,
   .pdf-sidebar {
@@ -238,7 +238,7 @@ html[dir="rtl"] body {
   }
 }
 
-/* Loading animations */
+
 @keyframes pulse-slow {
   0%,
   100% {
@@ -253,7 +253,7 @@ html[dir="rtl"] body {
   animation: pulse-slow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
 }
 
-/* Search highlight styles */
+
 .pdf-search-highlight {
   background-color: #fef08a;
   border: 1px solid #eab308;
@@ -265,7 +265,7 @@ html[dir="rtl"] body {
   border-color: #ea580c;
 }
 
-/* Accessibility improvements */
+
 .pdf-controls button:focus {
   outline: 2px solid #059669;
   outline-offset: 2px;
@@ -276,12 +276,12 @@ html[dir="rtl"] body {
   outline-offset: 2px;
 }
 
-/* Enhanced smooth scrolling */
+
 html {
   scroll-behavior: smooth;
 }
 
-/* Article card hover effects */
+
 .article-card {
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -290,7 +290,7 @@ html {
   transform: translateY(-8px) scale(1.02);
 }
 
-/* Reading progress bar */
+
 .reading-progress {
   position: fixed;
   top: 0;
@@ -302,13 +302,13 @@ html {
   transition: width 0.3s ease;
 }
 
-/* Enhanced focus styles for accessibility */
+
 .focus\:ring-emerald:focus {
   outline: none;
   box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.5);
 }
 
-/* Better text selection */
+
 ::selection {
   background: rgba(5, 150, 105, 0.2);
   color: inherit;
@@ -319,7 +319,7 @@ html {
   color: inherit;
 }
 
-/* Text utilities */
+
 .line-clamp-3 {
   display: -webkit-box;
   -webkit-line-clamp: 3;
@@ -336,7 +336,7 @@ html {
   overflow: hidden;
 }
 
-/* Dark mode support */
+
 @media (prefers-color-scheme: dark) {
   .pdf-container {
     background: #1f2937;

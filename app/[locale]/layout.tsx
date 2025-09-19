@@ -70,7 +70,7 @@ export default async function LocaleLayout({
   const messages = (await import(`@/locales/${locale}.json`)).default;
 
   return (
-    <html lang={locale} dir={dir} className={`${fontClass}`}>
+    <html lang="ar" dir="rtl">
       <head>
         <style dangerouslySetInnerHTML={{ __html: criticalCSS }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
